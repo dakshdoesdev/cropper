@@ -12,6 +12,10 @@ Cropper is a student agricultural robotics project. This repository preserves a 
 - **Subsequent prototype:** N.Planter preserves the owner-supplied agricultural device interface design in a local Flutter simulation. It has independent hackathon-prototype context, described in the [original project guide](docs/N-PLANTER-PROTOTYPE.md). The award above belongs to Cropper's documented school project, not a verified award for this Flutter prototype.
 - **Source recovery:** The original TeraTendor project, Arduino firmware, and Blender source were not recovered. No claim is made that the Flutter source here is the original robot code or that it has been connected to historical hardware.
 
+## What I learned with Cropper
+
+During the original school robotics project, I learned app development using Flutter and Dart, interface design with Figma, Arduino programming in C, and 3D modeling in Blender. I also practiced hardware–software integration, teamwork, prototyping and presenting the project to judges. These are skills from the development journey, not a claim that the unrecovered firmware or Blender project is contained here.
+
 ## N.Planter app concept
 
 ![N.Planter design concept](docs/n-planter-hero.png)
