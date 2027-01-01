@@ -1,45 +1,34 @@
-# N.Planter Prototype
+# Cropper · N.Planter prototype
 
-N.Planter began as an independent hackathon prototype developed at an event held at IIT Bombay. It is not affiliated with or endorsed by IIT Bombay, and no prize or award is claimed.
+Cropper is a student agricultural robotics project. This repository preserves a later Flutter interface prototype, N.Planter, for planning simulated agricultural-device tasks. The app is not the recovered original robot software.
 
-![N.Planter hero](docs/n-planter-hero.png)
+## Project evidence
 
-The hero above was generated from the owner-supplied N.Planter design reference and cleaned into consistent app branding. The raw reference is intentionally not redistributed.
+![Official school award photo — Agritech Pioneers](docs/cropper-award-photo.jpeg)
 
-## What This Prototype Includes
+*Official PIET school award photo, credited to [PIET Sanskriti's National Innovation Champions page](https://pietsanskritinfl.com/national-inovation-champions/). This is documentary evidence, not a generated app screenshot.*
 
-- Home / device dashboard screen branded `N.Planter`
-- Schedule screen with `Name`, `Time`, `Repeat`, `Area size`, and `Pattern`
-- Run Details screen with a simulated route preview, simulated coverage, area, and estimated time
-- One shared in-memory demo state across all three screens
-- Responsive Material 3 UI in bright green, off-white, and dark teal
+- **30 November 2024:** Agritech Pioneers, the school team associated with Cropper, received first consolation prize (₹11,000) in the school category. See the [official school poster](https://pietsanskritinfl.com/national-inovation-champions/) and [organizer report, page 7](https://www.piet.co.in/wp-content/uploads/2025/01/National-Innovation-Award-2024.pdf#page=7).
+- **Subsequent prototype:** N.Planter preserves the owner-supplied agricultural device interface design in a local Flutter simulation. It has independent hackathon-prototype context, described in the [original project guide](docs/N-PLANTER-PROTOTYPE.md). The award above belongs to Cropper's documented school project, not a verified award for this Flutter prototype.
+- **Source recovery:** The original TeraTendor project, Arduino firmware, and Blender source were not recovered. No claim is made that the Flutter source here is the original robot code or that it has been connected to historical hardware.
 
-## Implemented vs Simulated
+## N.Planter app concept
 
-Implemented:
+![N.Planter design concept](docs/n-planter-hero.png)
 
-- Local Flutter UI and navigation
-- Form validation for schedule name and area size
-- In-memory schedule updates reflected across screens
-- Simulated route and metrics rendering
+*Generated concept image based on the owner's design reference, from the existing N.Planter repository; not a runtime screenshot.*
 
-Simulated only:
+The app includes a dashboard, schedule editor, run details, validation and local state. Device telemetry, route execution, coverage and any Bluetooth/IoT/hardware controls are simulated only. No firmware or backend is included.
 
-- Device telemetry
-- Route execution
-- Coverage calculations
-- Any robot, Bluetooth, backend, IoT, or hardware control behavior
+## Run and test
 
-## Setup
+Install a compatible Flutter SDK (Dart ^3.13.0) and a supported device toolchain.
 
 ```bash
 flutter pub get
 flutter run
-```
-
-## Test Commands
-
-```bash
 flutter analyze
 flutter test
 ```
+
+This repository is based on the [original N.Planter source at commit 2503117](https://github.com/dakshdoesdev/n-planter/tree/25031173997fc286d76ec07c77f3990bcc1c2245). The original application files, license, test and commit history are preserved. Flutter was unavailable in the consolidation environment, so tests and actual app rendering were not rerun here.
